@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.env
+venv/
+.venv/
+
+# Scripts auxiliares (opcional - remova se quiser versionar)
+# renomear_conversas.py
+# remover_duplicados.py
+test_regex.py
